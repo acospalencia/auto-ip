@@ -1,0 +1,14 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+
+# herramientas de IA y LLMs
+.claude/
+.cursorrules
+.anthropic/
+
+# Historiales de terminal y entornos locales (por si acaso)
+.env
+.env.local
